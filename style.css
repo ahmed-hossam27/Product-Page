@@ -1,0 +1,687 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial;
+}
+
+body {
+  background: #f0f0f4;
+  padding-top: 100px;
+}
+
+.header {
+  display: flex;
+  padding: 20px 80px;
+  background: #dfd9f3;
+  justify-content: center;
+  gap: 400px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 50px;
+  z-index: 1000;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.icon img {
+  width: 30px;
+  background-color: #7a5cff;
+}
+
+nav .active {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #7a5cff;
+  font-size: 14px;
+  padding-bottom: 5px;
+  cursor: pointer;
+}
+
+.actives {
+  margin-left: 25px;
+  text-decoration: none;
+  color: #7a5cff;
+  font-size: 14px;
+  padding-bottom: 5px;
+  cursor: pointer;
+  border-bottom: 1px solid #7a5cff;
+}
+
+/* PRODUCT */
+.container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 90px;
+  padding: 80px 30px; 
+}
+
+.product-image {
+  background: white;
+  width: 420px;
+  height: 420px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 20px;
+  position: relative;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+}
+
+.product-image img {
+  width: 380px;
+  border-radius: 20px;
+}
+
+.offer {
+  position: absolute;
+  top: 40px;
+  left: 40px;
+  background: #7a5cff;
+  color: white;
+  padding: 3px 5px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+
+.product-info {
+  max-width: 520px;
+}
+
+.tags span {
+  background: #b8aaf8;
+  color: white;
+  padding: 6px 12px;
+  border-radius: 20px;
+  margin-right: 10px;
+  font-size: 13px;
+}
+
+h1 {
+  font-size: 40px;
+  margin: 20px 0;
+}
+
+h1 span {
+  color: #7a5cff;
+}
+
+.desc {
+  color: #555;
+  line-height: 1.7;
+}
+
+.price {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.price h2 {
+  font-size: 28px;
+}
+
+.price del {
+  color: #999;
+}
+
+.save {
+  background: #ffe2e2;
+  color: red;
+  padding: 5px 10px;
+  border-radius: 10px;
+  font-size: 12px;
+}
+
+.payment {
+  margin: 12px 0 25px;
+  color: #777;
+  font-size: 14px;
+}
+
+.cart {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 40px;
+  background: linear-gradient(90deg, #7a5cff, #a070ff);
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.wishlist {
+  width: 100%;
+  margin-top: 15px;
+  padding: 14px;
+  border-radius: 40px;
+  border: 1px solid #ccc;
+  background: white;
+  cursor: pointer;
+}
+
+/* COMPARE GRID */
+.compare-section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.compare-header h2 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.compare-header h2 span {
+  color: #7c5cff;
+}
+
+.compare-header p {
+  font-size: 14px;
+  margin-bottom: 40px;
+  color: #555;
+}
+
+.table-wrapper {
+  display: flex;
+  justify-content: center;
+}
+
+table {
+  width: 100%;
+  max-width: 1200px;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+th,
+td {
+  padding: 15px;
+  border-bottom: none; /* الغينا الخط */
+  text-align: center;
+}
+
+th {
+  background: #fafafa;
+}
+
+.main {
+  background: #e5def8; /* اللون البنفسجي الخفيف */
+}
+
+.feature {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: flex-start;
+}
+
+/* التعديل المهم */
+.feature .table-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.badge {
+  background: #7b61ff;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 13px;
+}
+.sallary {
+  color: #7b61ff;
+}
+
+.price {
+  color: #7b61ff;
+  font-weight: bold;
+}
+
+.red {
+  color: #ff4d4d;
+}
+
+.winner {
+  max-width: 300px;
+  margin: 20px auto;
+  background: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  border: 1px solid #dcdcec;
+  color: #0a7c1a;
+  font-weight: bold;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+/* Title */
+.title {
+  text-align: center;
+  margin-top: 70px;
+}
+.title span {
+  color: #6c4df6;
+}
+.title p {
+  color: #8a8a8a;
+  font-size: 13px;
+}
+
+/* Layout */
+.wrapper {
+  width: 1040px;
+  margin: 40px auto;
+  display: flex;
+  gap: 30px;
+  align-items: flex-start; /* مهم عشان sticky يشتغل */
+}
+
+/* Rating */
+.rating {
+  width: 250px; /* صغرنا السكشن */
+  background: #fff;
+  padding: 18px; /* قللنا padding */
+  border-radius: 16px;
+  border: 1px solid #eee;
+
+  position: sticky; /* يبقى ثابت مع السكرول */
+  top: 20px; /* مسافة من فوق */
+  height: fit-content; /* يتغير حسب المحتوى */
+}
+
+.rating h1 {
+  font-size: 44px;
+  margin: 0;
+}
+
+.stars {
+  color: #ffb400;
+  letter-spacing: 2px;
+}
+
+.small {
+  font-size: 13px;
+}
+
+.based {
+  font-size: 12px;
+  color: #888;
+}
+
+/* Progress */
+.progress-list {
+  list-style: none;
+  padding: 0;
+  margin: 15px 0;
+}
+
+.progress-list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 8px 0;
+  font-size: 12px;
+}
+
+.progress-list div {
+  flex: 1;
+  height: 6px;
+  background: #ececf2;
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.progress-list div::after {
+  content: "";
+  position: absolute;
+  height: 100%;
+  width: var(--w);
+  background: #ffb400;
+  border-radius: 10px;
+}
+
+/* Footer */
+.rating footer {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+  font-size: 12px;
+}
+
+/* Reviews */
+.reviews {
+  flex: 1;
+}
+
+article {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 16px;
+  padding: 18px;
+  margin-bottom: 16px;
+}
+
+/* Header */
+article header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Info (name + stars) */
+.info {
+  line-height: 1.2;
+}
+
+.info strong {
+  font-size: 14px;
+}
+
+.info small {
+  display: block;
+  font-size: 12px;
+  color: #777;
+}
+
+.info .stars {
+  margin-top: 4px;
+}
+
+/* Right meta */
+.meta {
+  margin-left: auto;
+  text-align: right;
+}
+
+.badge1 {
+  display: inline-block;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 20px;
+  background: #e8e4f9;
+  color: #6335ec;
+  margin-bottom: 3px;
+}
+
+/* Text */
+article p {
+  font-size: 13px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Avatar */
+.profile img {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+}
+
+/* Button */
+.load {
+  display: block;
+  margin: 30px auto 60px;
+  background: #6c4df6;
+  color: #fff;
+  border: none;
+  padding: 12px 30px;
+  border-radius: 25px;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.container2 {
+  text-align: center;
+  padding: 80px 40px;
+}
+
+.container2 h2 {
+  font-size: 28px;
+  font-weight: 700;
+}
+
+.container2 h2 span {
+  color: #6c4cff;
+}
+
+.container2 .subtitle {
+  margin-top: 10px;
+  color: #777;
+  font-size: 14px;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  width: 260px;
+  padding: 20px;
+  border-radius: 16px;
+  text-align: left;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.card p {
+  font-size: 13px;
+  color: #666;
+  line-height: 1.5;
+  margin-bottom: 15px;
+}
+
+.container2 .bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.container2 .bottom span {
+  font-weight: bold;
+  font-size: 16px;
+}
+
+.container2 button {
+  background: #7c5cff;
+  color: #fff;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 12px;
+  transition: 0.3s;
+}
+
+.container2 button:hover {
+  background: #5a3ee6;
+}
+
+/* badges */
+.page {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  padding: 4px 10px;
+  font-size: 11px;
+  border-radius: 12px;
+  color: #fff;
+}
+
+.green {
+  background: #27c39f;
+}
+
+.blue {
+  background: #3da9fc;
+}
+
+.orange {
+  background: #ff8c42;
+}
+
+.container2 .view-all {
+  margin-top: 40px;
+}
+
+.container2 .view-all button {
+  background: transparent;
+  border: 2px solid #7c5cff;
+  color: #7c5cff;
+  padding: 10px 25px;
+  border-radius: 25px;
+  font-size: 14px;
+}
+
+.container2 .view-all button:hover {
+  background: #7c5cff;
+  color: #fff;
+}
+
+
+.footer {
+  background: #0b1c35;
+  color: #fff;
+  padding: 60px 80px 20px;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-col {
+  max-width: 250px;
+}
+
+.footer-col h4 {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.footer-col a {
+  display: block;
+  color: #bbb;
+  margin-bottom: 10px;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+.footer-col a:hover {
+  color: white;
+}
+
+.footer-col p {
+  font-size: 14px;
+  color: #bbb;
+  margin: 15px 0;
+  line-height: 1.6;
+}
+
+/* logo */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+}
+
+.logo img {
+  width: 25px;
+  background-color: #5a3ee6;
+}
+
+/* social icons */
+.social img {
+  width: 30px;
+  margin-right: 10px;
+  background: #1a2a45;
+  padding: 6px;
+  border-radius: 6px;
+}
+
+/* bottom */
+.footer-bottom {
+  max-width: 1200px;
+  margin: 40px auto 0;
+  padding-top: 20px;
+  border-top: 1px solid #223354;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom p {
+  font-size: 13px;
+  color: #bbb;
+}
+
+.payments img {
+  width: 40px;
+  margin-left: 20px;
+  background: white;
+  padding: 5px;
+  border-radius: 6px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .compare-table {
+    grid-template-columns: 1.5fr 2fr 2fr 2fr 2fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .compare-table {
+    grid-template-columns: 1fr;
+  }
+  .grid-row > div {
+    justify-content: flex-start;
+    padding: 12px 15px;
+    text-align: left;
+  }
+  .feature {
+    padding-left: 10px;
+  }
+  .product.highlight {
+    border-left: none;
+    border-right: none;
+  }
+}
